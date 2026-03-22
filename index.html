@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta
+      name="description"
+      content="Hernando County public safety companion with official alert links, emergency contacts, preparedness tools, and quick local notes."
+    />
+    <title>Hernando Ready</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="phone-frame" aria-label="Hernando Ready mobile application">
+        <header class="hero-card glass-panel">
+          <div class="status-row">
+            <span>Hernando County, FL</span>
+            <span id="liveClock" aria-label="Current time">--:--</span>
+          </div>
+          <p class="eyebrow">Mobile public safety companion</p>
+          <h1>Hernando Ready</h1>
+          <p class="hero-copy">
+            A mobile-first hub for emergency numbers, official alerts, community bulletins,
+            and your own preparedness notes — designed for lawful public awareness, not
+            real-time law enforcement tracking.
+          </p>
+          <div class="hero-actions">
+            <a class="primary-btn" href="https://www.hernandosheriff.org/CodeRed.aspx" target="_blank" rel="noreferrer">
+              Enable alerts
+            </a>
+            <a class="secondary-btn" href="#quickActions">Open dashboard</a>
+          </div>
+        </header>
+
+        <section class="metrics-grid" aria-label="Quick status overview">
+          <article class="metric-card glass-panel accent-blue">
+            <span class="metric-label">Emergency</span>
+            <strong>911</strong>
+            <p>For immediate threats or urgent response.</p>
+          </article>
+          <article class="metric-card glass-panel accent-teal">
+            <span class="metric-label">Sheriff non-emergency</span>
+            <strong>(352) 754-6830</strong>
+            <p>Official HCSO non-emergency line.</p>
+          </article>
+          <article class="metric-card glass-panel accent-gold">
+            <span class="metric-label">Recorded updates</span>
+            <strong>(352) 754-4111</strong>
+            <p>Emergency management message line.</p>
+          </article>
+        </section>
+
+        <section id="quickActions" class="glass-panel section-card">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Official resources</p>
+              <h2>Quick actions</h2>
+            </div>
+            <span class="section-pill">1 tap</span>
+          </div>
+          <div class="action-grid" id="actionGrid"></div>
+        </section>
+
+        <section class="glass-panel section-card">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Preparedness</p>
+              <h2>Go-bag checklist</h2>
+            </div>
+            <button class="text-btn" id="resetChecklist" type="button">Reset</button>
+          </div>
+          <div class="checklist" id="checklist"></div>
+        </section>
+
+        <section class="glass-panel section-card notes-card">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Personal log</p>
+              <h2>Neighborhood notes</h2>
+            </div>
+            <span class="section-pill">Stored on this device</span>
+          </div>
+          <form id="noteForm" class="note-form">
+            <label>
+              <span>What do you want to remember?</span>
+              <textarea
+                id="noteInput"
+                rows="4"
+                maxlength="280"
+                placeholder="Example: Save flood route detour, write down suspicious vehicle info for a later official report, or note where your family meetup spot is."
+              ></textarea>
+            </label>
+            <button class="primary-btn full-width" type="submit">Save note</button>
+          </form>
+          <div id="notesList" class="notes-list" aria-live="polite"></div>
+        </section>
+
+        <section class="glass-panel section-card">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Guide</p>
+              <h2>When to use this app</h2>
+            </div>
+          </div>
+          <ul class="info-list">
+            <li>Use official alert systems for fast countywide emergency notifications.</li>
+            <li>Use non-emergency contacts for routine concerns and 911 for urgent danger.</li>
+            <li>Store your own preparedness notes, plans, and important reminders.</li>
+            <li>Do not use this app to stalk, target, or interfere with law enforcement activity.</li>
+          </ul>
+        </section>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
